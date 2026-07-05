@@ -1,0 +1,16 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.pyo
+*.pyd
+
+# Large experiment artifacts and datasets
+*.feather
+*.pt
+*.pth
+*.ckpt
+table_iv_runs/
+table_iv_source_runs/
+
+# Nested clone used only as a README/reference copy
+repo/
